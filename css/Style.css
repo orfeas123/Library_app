@@ -1,0 +1,14 @@
+.topnav {
+
+  background-color: #3b1b01;
+  display: flex;
+  justify-content: right;
+  
+}
+
+.topnav a {
+  color: #f2f2f2;
+  text-align: center;
+
+  text-decoration: none;
+}
