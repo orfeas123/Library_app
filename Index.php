@@ -13,6 +13,7 @@ if(isset($_SESSION['user']))
 <!DOCTYPE html>
 <html>
   <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/Style.css" />
   </head>
 <body>
@@ -20,14 +21,11 @@ if(isset($_SESSION['user']))
       <h1>Library</h1>
     </header>
    <div class="topnav">
-          <form  method="GET">
-          <a><label >Username:</label></a>
-          <input type="text"  name="username" >
-          <a><label >Password:</label></a>
-          <input type="password"  name="password" >
+    
+          <a href="login.php">Log In</a>
+          <a href="register.php">Sign Up</a>
         
-          <input type="submit" value="Submit">
-        </form> 
+        
 
                     
     </div>    
@@ -36,4 +34,3 @@ if(isset($_SESSION['user']))
 </body>
 </html>
 
-<?php
