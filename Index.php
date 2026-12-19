@@ -1,11 +1,7 @@
 <?php 
     
 session_start();
-if(isset($_SESSION['user']))
-{
-	 header('Location: account.php');
-   exit();
-}
+
 
   
 ?>
@@ -28,17 +24,16 @@ if(isset($_SESSION['user']))
   <header>
       <h1>Municipal Library prototype</h1>
     </header>
-   <div class="topnav">
-    
-          <a href="login.php" >Log In</a>
-          <a href="register.php">Sign Up</a>
+    <div class="topnav">
+      <?php if (isset($_SESSION['user_id'])): ?>
+          <a href="dashboard.php">Dashboard</a>
           <a href="logout.php">Log out</a>
-        
-        
-
-                    
-    </div>    
-  <h2>Hello! We wellcome you in our website for our Library. In here you can see and rent all the books we have in store for you online! Or if you want you can find us and rent them in person!  </h2>
+      <?php else: ?>
+          <a href="login.php">Log In</a>
+          <a href="register.php">Sign Up</a>
+      <?php endif; ?>
+    </div>
+  <h2>Hello! We welcome you in our website for our Library. In here you can see and rent all the books we have in store for you online! Or if you want you can find us and rent them in person!  </h2>
   <div id="map" style="height: 400px"></div>
 	<script type="module">
 

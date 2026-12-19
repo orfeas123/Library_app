@@ -29,3 +29,9 @@
   color: white;
   padding: 5px;
 }
+body {
+    background-image: url("IMGS/backgroundimg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
