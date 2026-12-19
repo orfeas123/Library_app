@@ -6,6 +6,8 @@ if(isset($_SESSION['user']))
 	 header('Location: account.php');
    exit();
 }
+
+  
 ?>
 
 
@@ -24,12 +26,13 @@ if(isset($_SESSION['user']))
   </head>
 <body>
   <header>
-      <h1>Municipal Library and shit</h1>
+      <h1>Municipal Library prototype</h1>
     </header>
    <div class="topnav">
     
           <a href="login.php" >Log In</a>
           <a href="register.php">Sign Up</a>
+          <a href="logout.php">Log out</a>
         
         
 

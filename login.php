@@ -5,6 +5,8 @@
 {
 	 header('Location: dashboard.php');
      exit();
+
+
 }
 $error = '';
 
@@ -47,7 +49,7 @@ $error = '';
         <?php endif; ?>
         <form id = "SubmitInfo"  method="POST">
             <label >Password:</label><br>
-            <input type="password"  name="password" ><br><br>
+            <input type="password"  name="password" requiredS ><br><br>
             <label>Email:</label><br>
             <input type="email" name="email" required><br><br>
             
